@@ -1,0 +1,123 @@
+# TASK: Convert Existing Node.js Website into a Native Android APK
+
+Act as a Senior Android Developer, Node.js Engineer, and Mobile Application Architect.
+
+I have an existing complete Node.js website project. Your task is to analyze the ENTIRE repository and convert it into a fully functional Android application while preserving the original website's design and functionality.
+
+## 1. PROJECT ANALYSIS
+- Inspect the entire repository before making changes.
+- Identify the framework (Express, Next.js, React, Vite, etc.).
+- Understand the existing architecture, routes, authentication, APIs, assets, and dependencies.
+- Identify the correct production URL and how the website works.
+- Do not delete or damage existing project files.
+- Do not rebuild the website from scratch.
+
+## 2. ANDROID APPLICATION
+Create a proper Android application named according to the existing website branding.
+
+Requirements:
+- Generate a real installable APK.
+- Use Android WebView or the most appropriate integration for the existing architecture.
+- Load this website URL:
+
+http://email.com
+
+- Preserve the website's original design exactly.
+- Keep the same colors, fonts, animations, layouts, icons, images, and responsive behavior.
+- The application must open directly into the website, not a browser.
+- No unnecessary browser address bar or browser interface.
+
+## 3. WEBVIEW FEATURES
+Implement:
+- JavaScript enabled.
+- DOM Storage enabled.
+- Cookies and session persistence.
+- Secure HTTPS support when available.
+- File upload support.
+- Camera and microphone permissions when the website requires them.
+- Downloads support.
+- External links handling.
+- Back button navigation.
+- Proper loading screen.
+- Network error screen with retry button.
+- Internet connectivity detection.
+- Full-screen support when required.
+- Keyboard handling.
+- Responsive mobile viewport.
+
+## 4. AUTHENTICATION & SESSION
+- Preserve login sessions.
+- Support cookies and localStorage.
+- Do not log users out unnecessarily.
+- Keep the session when closing and reopening the application.
+- Support existing authentication mechanisms.
+
+## 5. NATIVE ANDROID DESIGN
+Create:
+- Professional splash screen.
+- Application icon based on the existing website logo.
+- App name and package configuration.
+- Proper Android status bar and navigation bar colors.
+- Modern Android theme.
+- Portrait and landscape support.
+- Proper permissions in AndroidManifest.xml.
+
+## 6. PROJECT STRUCTURE
+Create a clean Android project inside a separate directory:
+
+/android-app
+
+Keep the original Node.js website untouched unless a necessary integration change is required.
+
+Include:
+- MainActivity
+- WebView configuration
+- Splash screen
+- AndroidManifest.xml
+- Resources
+- App icons
+- Gradle configuration
+- Build instructions
+
+Choose Kotlin or Java based on the most appropriate implementation.
+
+## 7. TESTING
+Before finishing:
+- Verify the website loads correctly.
+- Test navigation.
+- Test login and session persistence.
+- Test file uploads if supported.
+- Test mobile responsiveness.
+- Test Android back navigation.
+- Fix compilation errors.
+- Verify APK generation.
+
+## 8. BUILD APK
+Build a debug APK that can be installed on Android.
+
+Expected output:
+
+android-app/app/build/outputs/apk/debug/app-debug.apk
+
+Also prepare instructions for generating a signed release APK.
+
+## 9. IMPORTANT RULES
+- Do not replace the website with a simplified version.
+- Do not create a basic browser wrapper without proper mobile integration.
+- Do not remove existing functionality.
+- Do not invent missing backend APIs.
+- Do not hardcode passwords, tokens, or private credentials.
+- Do not modify the original website's visual identity.
+- Make all necessary decisions independently after inspecting the repository.
+- If something is broken, diagnose and fix it rather than ignoring it.
+
+## FINAL DELIVERY
+When finished, provide:
+1. Summary of the existing project architecture.
+2. Android project location.
+3. List of implemented features.
+4. Build and installation instructions.
+5. APK file location.
+6. Any remaining issues.
+
+Start by inspecting the entire repository, then implement the Android application completely.
